@@ -25,3 +25,5 @@ fix or add, then decides whether to make it theirs.
   why-us → doctors → reviews → fees → emergency → new patients →
   booking form (composes into WhatsApp) → FAQ → visit (hours table,
   directions) → final CTA.
+
+<!-- Deploy note: preview built 4 Dec 2026 for a build-first WhatsApp pitch. -->
